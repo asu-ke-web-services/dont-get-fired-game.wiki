@@ -12,6 +12,6 @@ Agenda:
     - Jasmine
     - TravisCI
     - Gulp
-    - Phaser
+    - [Phaser](http://phaser.io/)
 * Open Discussion and Questions
 * Next Meeting
