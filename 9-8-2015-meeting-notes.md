@@ -13,5 +13,6 @@ Agenda:
     - TravisCI
     - Gulp
     - [Phaser](http://phaser.io/)
+        - [Phaser Tutorials](http://www.joshmorony.com/category/phaser-tutorials/)
 * Open Discussion and Questions
 * Next Meeting
