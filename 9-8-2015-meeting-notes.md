@@ -6,6 +6,7 @@ Agenda:
     - Branches
     - Forks
     - Pull Requests
+    - Code Reviews
 * Technology
     - JavaScript
     - Jasmine
@@ -13,3 +14,4 @@ Agenda:
     - Gulp
     - Phaser
 * Open Discussion and Questions
+* Next Meeting
