@@ -1,6 +1,7 @@
 # Agenda
 
 * Introductions - Names, Goals, Skills
+* [Sustainability Education Certificate](https://sustainabilityeducation.asu.edu/)
 * Game Ideas
     - [Sustainability Card Game](http://blog.ted.com/play-the-sustainability-card-game/), [Official Website](http://www.designplaycards.com/#!the-cards/c24mq)
     - [Electrocity](http://www.electrocity.co.nz/Game/game.aspx)
