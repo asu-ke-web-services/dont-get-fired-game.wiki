@@ -1,4 +1,4 @@
-Agenda:
+# Agenda
 
 * Introductions - Names, Goals, Skills
 * Game Ideas
@@ -19,3 +19,5 @@ Agenda:
         - [Phaser Tutorials](http://www.joshmorony.com/category/phaser-tutorials/)
 * Open Discussion and Questions
 * Next Meeting
+
+# Notes
