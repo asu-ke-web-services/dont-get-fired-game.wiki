@@ -23,7 +23,12 @@
 
 # Notes
 
-Went over Sustainability Education.
+* Introductions, team is familiar with Java. Some familiar with C#, C++, C, Python, JavaScript, HTML5
+* Went over Sustainability Education
+* Discussed Git, Github, Branches, Pull Requests, comparison to HG and SVN
+* Use small commits, do one thing. Always **DO ONE THING**.tm
+* Talked about code reviews
+* No talk about the game specifics, other than it will be written in Phaser (most likely)
 
 # Next Meeting
 
