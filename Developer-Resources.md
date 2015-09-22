@@ -9,8 +9,16 @@ This page contains links and tutorials on many aspects of the development proces
 
 # Node and NPM
 
+We use NPM during development, which relies on Node.js. Note that we are *not* using Node.js directly, so only understanding what it is is necessary. Don't worry about how to make a server or how events work in Node.js. 
+
+* [About Node.js](https://nodejs.org/en/about/)
+* [What is NPM?](https://docs.npmjs.com/getting-started/what-is-npm)
+
 # Gulp
 
 # Jasmine
+
+* [Jasmine Introduction](http://jasmine.github.io/edge/introduction.html)
+* ★ [How Do I Jasmine?](http://evanhahn.com/how-do-i-jasmine/)
 
 # Phaser
