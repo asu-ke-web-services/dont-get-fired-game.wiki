@@ -23,7 +23,7 @@ There are some constraints when we pick the final idea, but please do not think 
 * Shared game ideas. Tons of great ideas!
 * Went of what sustainability is: [Link to the Google Slides presentation](https://docs.google.com/presentation/d/1iHWGGLG2YZEmOCCCnVq3_nw7FI4bWCkQ_xxE0xJ3s44/pub?start=false&loop=false&delayms=3000).
 * The team settled on creating a resource management game, with inspiration from [ElectroCity](http://www.electrocity.co.nz/).
-* The teams' "homework" is to start learning JavaScript.
+* The teams' "homework" is to start learning JavaScript. Please see [the Developer Resources wiki page](developer-resources) for tutorials on JavaScript.
 
 # Next Meeting
 
