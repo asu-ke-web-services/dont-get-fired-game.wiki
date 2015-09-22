@@ -1,1 +1,2 @@
-[Meeting Notes](meeting-notes)
+- [Meeting Notes](meeting-notes)
+- [Developer Resources](developer-resources)
