@@ -22,3 +22,9 @@ We use NPM during development, which relies on Node.js. Note that we are *not* u
 * ★ [How Do I Jasmine?](http://evanhahn.com/how-do-i-jasmine/)
 
 # Phaser
+
+
+# Git
+
+* [A Note About Git Commit Messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
+* ★ [Writing Good Commit Messages](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
