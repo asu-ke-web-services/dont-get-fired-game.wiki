@@ -28,3 +28,4 @@ We use NPM during development, which relies on Node.js. Note that we are *not* u
 
 * [A Note About Git Commit Messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
 * ★ [Writing Good Commit Messages](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
+* [Git-Flow | How it's used and why you should](http://www.devops-blog.net/git/git-flow-how-its-used-and-why-you-should)
