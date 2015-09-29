@@ -11,7 +11,7 @@
 * Analyzed game design
 * Raised questions over
 * Began breaking down work
-* Went over d[developer resources](https://github.com/gios-asu/sustainability-game/wiki/developer-resources)
+* Went over [developer resources](https://github.com/gios-asu/sustainability-game/wiki/developer-resources)
 
 # Next Meeting
 
