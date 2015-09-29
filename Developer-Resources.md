@@ -6,6 +6,7 @@ This page contains links and tutorials on many aspects of the development proces
 * [Mozilla MDN: JavaScript Basics](https://developer.mozilla.org/en-US/Learn/Getting_started_with_the_web/JavaScript_basics) • [Archive](https://archive.is/tIVTw)
 * [JavaScript Patterns](http://shichuan.github.io/javascript-patterns/) • [Archive](https://archive.is/XPDp0)
 * ★ [JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/) • [Archive](https://archive.is/eEmXz)
+* [The Event Loop](https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop)
 
 # Node and NPM
 
