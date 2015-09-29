@@ -17,6 +17,8 @@ We use NPM during development, which relies on Node.js. Note that we are *not* u
 
 # Gulp
 
+* [An Introduction to Gulp](http://callmenick.com/post/an-introduction-to-gulp)
+
 # Jasmine
 
 * [Jasmine Introduction](http://jasmine.github.io/edge/introduction.html)
