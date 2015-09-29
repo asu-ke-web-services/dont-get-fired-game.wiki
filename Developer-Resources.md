@@ -26,6 +26,8 @@ We use NPM during development, which relies on Node.js. Note that we are *not* u
 
 # Phaser
 
+* If you have access to Lynda, it goes through a very good tutorial of Phaser. The end result of the Lynda tutorial is available [here](https://github.com/idmontie/Lynda-Game-Dev-With-Phaser).
+* [Phaser Tutorials](http://www.joshmorony.com/category/phaser-tutorials/) - a little advanced
 
 # Git
 
