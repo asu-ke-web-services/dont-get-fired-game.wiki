@@ -7,6 +7,7 @@
 
 * [Sustainability Game Design Document 9-29-2015.pdf](https://github.com/gios-asu/sustainability-game/files/4529/Sustainability.Game.Design.Document.9-29-2015.pdf)
 * [9-28-2015 Game Design and Breakdown.pptx](https://github.com/gios-asu/sustainability-game/files/4531/9-28-2015.Game.Design.and.Breakdown.pptx)
+* [9-28-2015 Game Design and Breakdown.pdf](https://github.com/gios-asu/sustainability-game/files/5399/9-28-2015.Game.Design.and.Breakdown.pdf)
 * Went over game design
 * Analyzed game design
 * Raised questions over
