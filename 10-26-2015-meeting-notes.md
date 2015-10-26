@@ -4,4 +4,13 @@
 
 # Meeting Notes
 
+- Went over Git
+- Went over Travis
+- Pull Requests
+- Getting everything to work on Windows.
+- [Completed Phaser project](https://github.com/mantaray-ar-side-projects/space-beat-three)
+
 # Next Meeting
+
+- Have stuff commit and pushed to Github.
+- Some tasks in Asana.
