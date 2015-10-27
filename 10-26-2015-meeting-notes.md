@@ -14,3 +14,5 @@
 
 - Have stuff commit and pushed to Github.
 - Some tasks in Asana.
+
+December 7th will be our last meeting for the semester.
