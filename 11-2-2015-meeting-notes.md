@@ -11,4 +11,6 @@ git config --global user.name "githubusername"
 git config --global user.email "your-email-address-you-used-with-github@domain.com"
 ```
 
+* https://www.gliffy.com/go/html5/9334143
+
 # Next Meeting
