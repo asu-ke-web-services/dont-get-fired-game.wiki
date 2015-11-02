@@ -1,5 +1,6 @@
 List of Meeting Notes:
 
+* [November 2, 2015](11-2-2015-meeting-notes)
 * [October 26, 2015](10-26-2015-meeting-notes)
 * [October 19, 2015](10-19-2015-meeting-notes)
 * [October 14, 2015](10-14-2015-meeting-notes)
