@@ -1,5 +1,5 @@
 List of Meeting Notes:
-
+* [February 18, 2016](2-25-16-meeting-notes)
 * [February 18, 2016](2-18-16-meeting-notes)
 * [February 11, 2016](2-11-16-meeting-notes)
 * [February 4, 2016](2-4-16-meeting-notes)
